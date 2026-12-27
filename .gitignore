@@ -1,0 +1,7 @@
+# параметры подключения и данные курса
+db_params.py
+*.sql
+
+__pycache__/
+.ipynb_checkpoints/
+.venv/
